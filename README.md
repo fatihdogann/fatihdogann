@@ -10,7 +10,7 @@ Backend-focused full-stack developer. I design APIs, data models and access cont
 
 ## Products
 
-- **[Gridpen](https://gridpen.mehmetfatihdogan.com.tr)** — Tables, formulas, charts and notes on one canvas, built on Yjs CRDTs with local storage and optional sync over a Node.js/Hono API.\
+- **[Gridpen](https://gridpen.mehmetfatihdogan.com.tr)** — Tables, formulas, charts, notes and presentations on one canvas, built on Yjs CRDTs with local storage and optional sync over a Node.js/Hono API; an MCP-capable AI agent can work on boards you permit.\
   [Demo](https://gridpen.mehmetfatihdogan.com.tr/demo?node=finance) · [Showcase](https://github.com/fatihdogann/gridpen-showcase)
 
 - **[Readflow](https://readflow.mehmetfatihdogan.com.tr)** — Local-first reading archive on Next.js and SQLite; summaries run through your own coding-agent CLI or MCP agent, with no LLM API key.\
@@ -22,7 +22,7 @@ Backend-focused full-stack developer. I design APIs, data models and access cont
 - **[Kalite](https://kalite.mehmetfatihdogan.com.tr)** — Accreditation reporting that traces program outcomes back to assessment data; NestJS, Prisma and PostgreSQL with role-based access.\
   [Showcase](https://github.com/fatihdogann/kalite-showcase)
 
-- **[Trader Defteri & Defter Terminal](https://defter.mehmetfatihdogan.com.tr)** — Trade journal with web and Flutter clients, plus a separate Next.js market workspace with backtesting that reads journal data without modifying it.\
+- **[Trader Defteri & Defter Terminal](https://defter.mehmetfatihdogan.com.tr)** — Trade journal with web and Flutter clients, plus a separate Next.js market workspace with a Pine-based Backtest Lab (server-side runs, walk-forward, commission and slippage) that reads journal data without modifying it.\
   [Showcase](https://github.com/fatihdogann/trader-defteri-showcase)
 
 ## Open-source tools
