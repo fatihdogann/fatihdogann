@@ -22,7 +22,7 @@ Backend-focused full-stack developer. I design APIs, data models and access cont
 - **[Kalite](https://kalite.mehmetfatihdogan.com.tr)** — Accreditation reporting that traces program outcomes back to assessment data; NestJS, Prisma and PostgreSQL with role-based access.\
   [Showcase](https://github.com/fatihdogann/kalite-showcase)
 
-- **[Trader Defteri & Defter Terminal](https://defter.mehmetfatihdogan.com.tr)** — Trade journal with web and Flutter clients, plus a separate Next.js market workspace with a Pine-based Backtest Lab (server-side runs, walk-forward, commission and slippage) that reads journal data without modifying it.\
+- **[Trader Defteri, Defter Bot & Defter Terminal](https://defter.mehmetfatihdogan.com.tr)** — Trade journal with web and Flutter clients, a Telegram bot that relays TradingView alerts and saves trades you confirm, plus a separate Next.js market workspace with a Pine-based Backtest Lab that reads journal data without modifying it.\
   [Showcase](https://github.com/fatihdogann/trader-defteri-showcase)
 
 ## Open-source tools
