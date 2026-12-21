@@ -10,20 +10,20 @@ Backend-focused full-stack developer. I design APIs, data models and access cont
 
 ## Products
 
+- **[TaskWork](https://taskwork.mehmetfatihdogan.com.tr)** — Offline-first planner for web, iOS and Android from one React codebase, synced through Supabase Auth and PostgreSQL access policies.\
+  [iOS](https://apps.apple.com/app/id6817678838) · [Android](https://play.google.com/store/apps/details?id=com.mehmetfatihdogan.taskwork) · [Showcase](https://github.com/fatihdogann/taskwork-showcase)
+
 - **[Gridpen](https://gridpen.mehmetfatihdogan.com.tr)** — Tables, formulas, charts, notes and presentations on one canvas, built on Yjs CRDTs with local storage and optional sync over a Node.js/Hono API; an MCP-capable AI agent can work on boards you permit.\
   [Demo](https://gridpen.mehmetfatihdogan.com.tr/demo?node=finance) · [Showcase](https://github.com/fatihdogann/gridpen-showcase)
 
 - **[Readflow](https://readflow.mehmetfatihdogan.com.tr)** — Local-first reading archive on Next.js and SQLite; summaries run through your own coding-agent CLI or MCP agent, with no LLM API key.\
   [Source](https://github.com/fatihdogann/readflow)
 
-- **[TaskWork](https://taskwork.mehmetfatihdogan.com.tr)** — Offline-first planner for web, iOS and Android from one React codebase, synced through Supabase Auth and PostgreSQL access policies.\
-  [iOS](https://apps.apple.com/app/id6817678838) · [Android](https://play.google.com/store/apps/details?id=com.mehmetfatihdogan.taskwork) · [Showcase](https://github.com/fatihdogann/taskwork-showcase)
+- **[Trader Defteri, Defter Bot & Defter Terminal](https://defter.mehmetfatihdogan.com.tr)** — Trade journal with web and Flutter apps, a Telegram bot that relays TradingView alerts and saves only the trades you confirm, and a Next.js market terminal whose Backtest Lab runs strategies in an isolated Python worker.\
+  [Showcase](https://github.com/fatihdogann/trader-defteri-showcase)
 
 - **[Kalite](https://kalite.mehmetfatihdogan.com.tr)** — Accreditation reporting that traces program outcomes back to assessment data; NestJS, Prisma and PostgreSQL with role-based access.\
   [Showcase](https://github.com/fatihdogann/kalite-showcase)
-
-- **[Trader Defteri, Defter Bot & Defter Terminal](https://defter.mehmetfatihdogan.com.tr)** — Trade journal with web and Flutter apps, a Telegram bot that relays TradingView alerts and saves only the trades you confirm, and a Next.js market terminal whose Backtest Lab runs strategies in an isolated Python worker.\
-  [Showcase](https://github.com/fatihdogann/trader-defteri-showcase)
 
 ## Open-source tools
 
