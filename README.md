@@ -1,10 +1,10 @@
 # Mehmet Fatih Doğan
 
-Backend-focused full-stack developer. I design APIs, data models and access control, and build the web and mobile apps on top of them, including offline-first clients that sync with a server.
+Backend-focused full-stack developer. I design APIs, data models and access control, and build the web and mobile apps on top of them, including offline-first clients that sync with a server. Five products are live, each built and run by me end to end, from deployment to backups and restore tests.
 
-- **Backend:** Node.js, NestJS, C# / ASP.NET Core, Python / Django
+- **Backend:** Node.js, NestJS, Express, C# / ASP.NET Core, Python / Django, MCP
 - **Frontend and mobile:** TypeScript, React, Next.js, Capacitor, Flutter
-- **Data and deployment:** PostgreSQL, SQLite, Prisma, Docker
+- **Data and deployment:** PostgreSQL, SQLite, Prisma, Supabase, Docker
 
 [Portfolio](https://mehmetfatihdogan.com.tr/en/projects) · [Project catalog](https://github.com/users/fatihdogann/projects/2) · [Contact](https://mehmetfatihdogan.com.tr/en/contact)
 
@@ -22,7 +22,7 @@ Backend-focused full-stack developer. I design APIs, data models and access cont
 - **[Kalite](https://kalite.mehmetfatihdogan.com.tr)** — Accreditation reporting that traces program outcomes back to assessment data; NestJS, Prisma and PostgreSQL with role-based access.\
   [Showcase](https://github.com/fatihdogann/kalite-showcase)
 
-- **[Trader Defteri, Defter Bot & Defter Terminal](https://defter.mehmetfatihdogan.com.tr)** — Trade journal with web and Flutter clients, a Telegram bot that relays TradingView alerts and saves trades you confirm, plus a separate Next.js market workspace with a Pine-based Backtest Lab that reads journal data without modifying it.\
+- **[Trader Defteri, Defter Bot & Defter Terminal](https://defter.mehmetfatihdogan.com.tr)** — Trade journal with web and Flutter apps, a Telegram bot that relays TradingView alerts and saves only the trades you confirm, and a Next.js market terminal whose Backtest Lab runs strategies in an isolated Python worker.\
   [Showcase](https://github.com/fatihdogann/trader-defteri-showcase)
 
 ## Open-source tools
